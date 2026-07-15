@@ -1,0 +1,20 @@
+[project]
+name = "uz-telegram-shop-builder"
+version = "0.1.0"
+description = "Telegram mini-catalog builder for small businesses in Uzbekistan"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi==0.111.0",
+  "uvicorn[standard]==0.30.1",
+  "sqlalchemy==2.0.31",
+  "pydantic==2.7.4",
+  "pydantic-settings==2.3.4",
+  "httpx==0.27.0",
+  "python-dotenv==1.0.1",
+  "python-multipart==0.0.9",
+  "bcrypt==5.0.0",
+  "PyJWT==2.13.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "httpx"]
